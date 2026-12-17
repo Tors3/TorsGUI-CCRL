@@ -214,6 +214,9 @@ the bench test a 64-bit Stockfish 10 (`SF10`). Missing inputs skip those tests w
 
 ## Acknowledgements
 
+- **Maurizio Platino**, who uses TorsGUI constantly for his tests, above all the matches and
+  gauntlets of [Triumviratus](https://github.com/Tors3/Triumviratus) against other engines, and
+  who also tests TorsGUI itself and has given valuable suggestions to improve it.
 - The testers who use TorsGUI every day and keep making it better (and starred it on GitHub):
   **Gabor**, who tests every release and reports everything useful or missing, from tablebase
   paths and BMI2 builds to random openings, abandoned games, withdrawing engines, crosstables and
